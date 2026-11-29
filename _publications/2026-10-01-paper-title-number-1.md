@@ -1,7 +1,7 @@
 ---
 title: "Learning what matters: Goal certainty shapes working memory prioritization"
 collection: publications
-date: 2026-01-01
+date: 2026-11-28
 citation: >-
   Zhang, C., Karagoz, A. B., & Kool, W. (2026). Learning what matters: Goal certainty shapes working memory prioritization.
   *PsyArXiv*.
